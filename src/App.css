@@ -1,0 +1,69 @@
+*{
+  margin: 0;
+}
+
+body {
+  background: cadetblue;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+  width: 60%;
+  min-height: 60vh;
+  margin: 40px auto;
+  background-color: palegoldenrod;
+  border: 5px solid black;
+  border-radius: 20px;
+}
+
+.signs {
+  font-size: 150px;
+  margin: 30px;
+  border-radius: 20px;
+}
+
+.signs:hover {
+  cursor: pointer;
+  background:wheat;
+}
+
+.reset {
+  padding: 20px;
+  background: brown;
+  border-radius: 15px;
+  color: white;
+}
+
+.result h2 {
+  font-size: 50px;
+ 
+}
+
+.lp {
+  font-size: 20px;
+}
+.result-box {
+  padding: 5px;
+  border-radius: 5px;
+  text-align: center;
+  display: inline-block;
+}
+
+.result-box-red {
+  background-color: red;
+  color: white;
+  margin-top: 20px;
+}
+
+.result-box-green {
+  background-color: green;
+  color: white;
+  margin-top: 20px;
+}
+
+.result-box-blue {
+  background-color:blue;
+  color: white;
+  margin-top: 20px;
+}
